@@ -121,7 +121,6 @@ def editProject(idx:int, key:str, content:str):
   Projects.editData(idx, key, content)
   return {"res":"OK"}
 
-
 @app.get("/admin")
 def adminPage(request: Request):
   return templates.TemplateResponse(request, "pages/ddfoethert.html")
